@@ -1,0 +1,11 @@
+{
+  "appId": "com.dunfasi.app",
+  "appName": "الدنفاسي",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#123A2B"
+  }
+}
